@@ -1,0 +1,171 @@
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: lightgreen;
+}
+
+.game {
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+}
+
+.card {
+    padding: 25px;
+    background-color: white;
+    border: 2px solid darkgreen;
+    border-radius: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+h1 {
+    color: darkgreen;
+    font-size: 45px;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+.label {
+    color: green;
+    font-weight: bold;
+}
+
+.intro {
+    line-height: 1.5;
+}
+
+select {
+    display: block;
+    width: 200px;
+    padding: 10px;
+    margin: 10px auto;
+}
+
+button {
+    padding: 12px 25px;
+    border: 0;
+    border-radius: 5px;
+    color: white;
+    background-color: green;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+.best {
+    color: gray;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.badge {
+    padding: 8px;
+    color: green;
+    background-color: lightgreen;
+    border-radius: 5px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    margin: 25px 0;
+}
+
+.scoreboard div {
+    padding: 10px;
+    background-color: #e5f5e5;
+}
+
+.scoreboard span,
+.scoreboard b {
+    display: block;
+    margin: 5px;
+}
+
+.pitch {
+    position: relative;
+    height: 180px;
+    overflow: hidden;
+    background-color: #75bd5b;
+    border: 2px solid green;
+}
+
+.ground {
+    position: absolute;
+    top: 50px;
+    width: 100%;
+    height: 80px;
+    background-color: #c99b5d;
+}
+
+.stumps {
+    position: absolute;
+    top: 45px;
+    right: 12%;
+    width: 10px;
+    height: 90px;
+    border-left: 3px solid white;
+    border-right: 3px solid white;
+}
+
+.batter {
+    position: absolute;
+    right: 4%;
+    bottom: 45px;
+    font-size: 45px;
+}
+
+#ball {
+    position: absolute;
+    top: 78px;
+    left: 7%;
+    width: 25px;
+    height: 25px;
+    background-color: red;
+    border-radius: 50%;
+}
+
+.message {
+    height: 25px;
+    color: darkgreen;
+    font-weight: bold;
+}
+
+#hitButton {
+    min-width: 180px;
+}
+
+#hitButton span {
+    padding: 3px;
+    color: green;
+    background-color: white;
+}
+
+.help {
+    color: gray;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    .top {
+        display: block;
+    }
+
+    .scoreboard {
+        font-size: 13px;
+    }
+}

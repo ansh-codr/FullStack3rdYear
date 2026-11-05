@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Last Over Cricket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="game">
+        <section id="startScreen" class="card">
+            <p class="label">MINI CRICKET</p>
+            <h1>Last Over</h1>
+            <p class="intro">Score 12 runs from 6 balls. Press Hit when the ball reaches the batter.</p>
+            <label for="difficulty">Choose difficulty</label>
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+            </select>
+            <button id="startButton">Start Game</button>
+            <p class="best">Best finish: <span id="bestStart">No score yet</span></p>
+        </section>
+
+        <section id="gameScreen" class="card hidden">
+            <div class="top">
+                <div>
+                    <p class="label">LAST OVER</p>
+                    <h2>Chase the target</h2>
+                </div>
+                <span id="difficultyText" class="badge"></span>
+            </div>
+            <div class="scoreboard">
+                <div><span>Runs needed</span><b id="runsNeeded">12</b></div>
+                <div><span>Balls left</span><b id="ballsLeft">6</b></div>
+                <div><span>Wickets</span><b id="wickets">2</b></div>
+            </div>
+            <div class="pitch">
+                <div class="ground"></div>
+                <div class="stumps"></div>
+                <div id="ball"></div>
+                <div class="batter">🏏</div>
+            </div>
+            <p id="message" class="message">Get ready...</p>
+            <button id="hitButton">HIT <span>Space</span></button>
+            <p class="help">Time your shot as the ball reaches the batter.</p>
+        </section>
+
+        <section id="resultScreen" class="card hidden">
+            <p id="resultLabel" class="label"></p>
+            <h1 id="resultTitle"></h1>
+            <p id="resultText"></p>
+            <p class="best">Best finish: <span id="bestResult"></span></p>
+            <button id="playAgain">Play Again</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
